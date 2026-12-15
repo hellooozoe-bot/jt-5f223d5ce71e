@@ -1,5 +1,5 @@
 /* Offline cache for the encrypted trip page. Contains no trip data. */
-const CACHE_VERSION = "20261215101535";
+const CACHE_VERSION = "20261215105144";
 const CACHE = "taipei-trip-" + CACHE_VERSION;
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./favicon.ico", "./favicon-16.png", "./favicon-32.png", "./apple-touch-icon.png"];
 
